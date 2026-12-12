@@ -1,0 +1,72 @@
+/* Polices Google : Playfair Display pour les titres, Montserrat pour le texte */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@700;900&display=swap');
+
+/* Variables : les couleurs et polices du club, modifiables à un seul endroit */
+:root {
+  --bleu: #00338D;
+  --bleu-nuit: #0A1A3F;
+  --jaune: #FFC72C;
+  --police-titres: 'Playfair Display', serif;
+  --police-texte: 'Montserrat', sans-serif;
+}
+
+body {
+  font-family: var(--police-texte);
+}
+
+h1, h2, h3 {
+  font-family: var(--police-titres);
+}
+
+/* Barre de navigation */
+.navbar-lions {
+  background-color: var(--bleu);
+}
+
+.navbar-lions .navbar-brand,
+.navbar-lions .nav-link {
+  color: white;
+  font-weight: 600;
+}
+
+.navbar-lions .nav-link:hover {
+  color: var(--jaune);
+}
+
+/* Bouton hamburger (mobile) en blanc */
+.navbar-lions .navbar-toggler-icon {
+  filter: invert(1);
+}
+
+
+
+
+
+
+
+
+/* Footer */
+
+
+.footer-lions {
+  background-color: var(--bleu);
+  color: white;
+  padding: 48px 0 24px;
+}
+
+.footer-lions h3 {
+  color: var(--jaune);
+}
+
+.footer-lions a {
+  color: white;
+  text-decoration: none;
+}
+
+.footer-lions a:hover {
+  color: var(--jaune);
+}
+
+.footer-copyright {
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+}
