@@ -7,6 +7,7 @@ const galerie = [
   { id: 3, image: "/images/image3.jpg", titre: "Moment du club 3" },
   { id: 4, image: "/images/image4.jpg", titre: "Moment du club 4" },
   { id: 5, image: "/images/image5.jpg", titre: "Moment du club 5" },
+    { id: 6, image: "/images/image6.jpg", titre: "Moment du club 6" },
 ];
 
 export default galerie;

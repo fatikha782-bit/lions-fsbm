@@ -70,3 +70,136 @@ h1, h2, h3 {
 .footer-copyright {
   border-top: 1px solid rgba(255, 255, 255, 0.3);
 }
+
+
+
+
+
+
+/* Hero (en-tête de la page d'accueil) */
+
+
+.hero-lions {
+  background-color: var(--bleu-nuit);
+  color: white;
+  padding: 80px 0;
+}
+
+.hero-lions h1 {
+  font-size: 3rem;
+  font-weight: 900;
+}
+
+.texte-jaune {
+  color: var(--jaune);
+}
+
+.hero-sur-titre {
+  color: var(--jaune);
+  font-weight: 700;
+  letter-spacing: 2px;
+  font-size: 0.9rem;
+}
+
+.hero-slogan {
+  font-size: 1.2rem;
+  margin: 20px 0 30px;
+}
+
+.hero-photo {
+  border-radius: 16px;
+  max-height: 420px;
+  width: 100%;
+  object-fit: cover;
+}
+
+
+
+
+
+/* Section présentation */
+
+.presentation-lions {
+  background-color: var(--bleu);
+  color: white;
+  padding: 64px 0;
+}
+
+.presentation-lions h2 {
+  color: var(--jaune);
+  margin-bottom: 16px;
+}
+
+
+
+
+
+/* Galerie */
+.galerie-lions {
+  background-color: var(--bleu-nuit);
+  color: white;
+  padding: 80px 0 40px;
+}
+
+.sous-titre-section {
+  color: #c9d4f0;
+  margin-bottom: 40px;
+}
+
+.carte-photo {
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.carte-photo img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.carte-photo:hover img {
+  transform: scale(1.08);
+}
+
+
+
+
+/* Événements */
+
+.evenements-lions {
+  background-color: #081433;
+  color: white;
+  padding: 80px 0;
+}
+
+.liste-evenements {
+  max-width: 880px;
+  margin: 0 auto;
+}
+
+.carte-evenement {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  background-color: #12296b;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 16px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.carte-evenement:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.35);
+}
+
+.date-evenement {
+  background-color: var(--jaune);
+  color: var(--bleu-nuit);
+  font-weight: 700;
+  border-radius: 8px;
+  padding: 12px 20px;
+  text-align: center;
+  min-width: 110px;
+}
