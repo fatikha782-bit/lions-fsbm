@@ -1,6 +1,6 @@
 // Cette page est la page d'accueil du site.
 // Elle est construite section par section :
-// 1) le hero  2) la présentation du club  3) la galerie photo  4) les événements
+// 1) le hero  2) la présentation  3) la galerie  4) les événements  5) l'appel final
 
 import React from 'react';
 import { Link } from 'react-router-dom';
@@ -101,6 +101,17 @@ function Accueil() {
               </div>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* Bandeau final : deuxième appel à rejoindre le club */}
+      <section className="appel-lions">
+        <div className="container text-center">
+          <h2>Prêt à servir l'humanité avec nous ?</h2>
+          <p>Rejoins la famille Lions FSBM et participe à nos actions.</p>
+          <Link to="/rejoindre" className="btn btn-dark btn-lg">
+            Rejoindre le club
+          </Link>
         </div>
       </section>
     </div>
